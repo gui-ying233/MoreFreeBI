@@ -4,7 +4,7 @@
 // @version      1.0.0
 // @description  去除商业内幕的订阅提示并显示更多内容（不一定能完全显示）
 // @author       鬼影233
-// @license      MIT
+// @license      MITNC-1.0
 // @match        https://www.businessinsider.com/*
 // @icon         https://www.businessinsider.com/public/assets/BI/US/favicons/favicon.svg
 // @supportURL   https://github.com/gui-ying233/MoreFreeBI/issues
